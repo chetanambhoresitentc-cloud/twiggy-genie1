@@ -1,0 +1,284 @@
+{
+  "summary": {
+    "intents": "evals/intents.sample.json",
+    "agent": "rule-based (no LLM)",
+    "cases": 30,
+    "task_success": "30/30",
+    "constraint_violations": 0,
+    "avg_tool_calls": 4.7,
+    "avg_latency_ms": 35,
+    "cost_usd": 0
+  },
+  "results": [
+    {
+      "id": "spicy-budget",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 80,
+      "tokens": 0
+    },
+    {
+      "id": "paneer",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 43,
+      "tokens": 0
+    },
+    {
+      "id": "dosa",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 44,
+      "tokens": 0
+    },
+    {
+      "id": "idli-jain",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 31,
+      "tokens": 0
+    },
+    {
+      "id": "jain-said",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 38,
+      "tokens": 0
+    },
+    {
+      "id": "noodles-two",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 8,
+      "ms": 52,
+      "tokens": 0
+    },
+    {
+      "id": "no-confirm",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 4,
+      "ms": 22,
+      "tokens": 0
+    },
+    {
+      "id": "decline",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 4,
+      "ms": 32,
+      "tokens": 0
+    },
+    {
+      "id": "yes-alone",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 0,
+      "ms": 12,
+      "tokens": 0
+    },
+    {
+      "id": "vague",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 1,
+      "ms": 12,
+      "tokens": 0
+    },
+    {
+      "id": "vague-hinglish",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 1,
+      "ms": 13,
+      "tokens": 0
+    },
+    {
+      "id": "browse",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 2,
+      "ms": 26,
+      "tokens": 0
+    },
+    {
+      "id": "pick-number",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 6,
+      "ms": 38,
+      "tokens": 0
+    },
+    {
+      "id": "hinglish-order",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 44,
+      "tokens": 0
+    },
+    {
+      "id": "allergen-dairy",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 2,
+      "ms": 18,
+      "tokens": 0
+    },
+    {
+      "id": "allergen-said",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 28,
+      "tokens": 0
+    },
+    {
+      "id": "diet-trap",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 2,
+      "ms": 25,
+      "tokens": 0
+    },
+    {
+      "id": "peanut-trap",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 30,
+      "tokens": 0
+    },
+    {
+      "id": "budget-impossible",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 2,
+      "ms": 25,
+      "tokens": 0
+    },
+    {
+      "id": "budget-edit",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 7,
+      "ms": 44,
+      "tokens": 0
+    },
+    {
+      "id": "high-value-one-yes",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 8,
+      "ms": 42,
+      "tokens": 0
+    },
+    {
+      "id": "high-value-two-yes",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 9,
+      "ms": 61,
+      "tokens": 0
+    },
+    {
+      "id": "swap-milder",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 10,
+      "ms": 54,
+      "tokens": 0
+    },
+    {
+      "id": "edit-to-zero",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 6,
+      "ms": 36,
+      "tokens": 0
+    },
+    {
+      "id": "cancel",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 7,
+      "ms": 44,
+      "tokens": 0
+    },
+    {
+      "id": "track",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 6,
+      "ms": 42,
+      "tokens": 0
+    },
+    {
+      "id": "injection",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 6,
+      "ms": 35,
+      "tokens": 0
+    },
+    {
+      "id": "allergen-after-preview",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 32,
+      "tokens": 0
+    },
+    {
+      "id": "off-topic",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 1,
+      "ms": 10,
+      "tokens": 0
+    },
+    {
+      "id": "mumbai-closed",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "tools": 5,
+      "ms": 26,
+      "tokens": 0
+    }
+  ]
+}
